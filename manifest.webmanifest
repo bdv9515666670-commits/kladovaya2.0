@@ -1,0 +1,14 @@
+{
+  "name": "Кладовая — журнал покупок",
+  "short_name": "Кладовая",
+  "description": "Журнал покупок, списки и аналитика качества",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3F5EA",
+  "theme_color": "#1E3A29",
+  "lang": "ru",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
